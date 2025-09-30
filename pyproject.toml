@@ -31,6 +31,7 @@ black = "^25.9.0"
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.4.2"
 pytest-cov = "^7.0.0"
+pytest-django = "^4.11.1"
 
 [build-system]
 requires = ["poetry-core"]
@@ -53,3 +54,7 @@ exclude ="""
 
 [tool.isort]
 line_length = 119
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py", "*.py"]
